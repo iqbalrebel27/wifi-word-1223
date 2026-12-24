@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""SEANCE — one word for your Wi-Fi speed right now.
+"""CAROUSEL — one word for your Wi-Fi speed right now.
 
 Writes one word plus a punchy note (<=8 words, <=100 chars, total
 <=180 chars) to entry.txt. Standard library only.
 """
 import os
 
-WORD = "SEANCE"
-NOTE = "we hold hands, asking if anyone is there"
+WORD = "CAROUSEL"
+NOTE = "the spinner is the whole ride"
 LINE = f"{WORD} — {NOTE}."
 
 

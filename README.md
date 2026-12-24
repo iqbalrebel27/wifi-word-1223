@@ -1,4 +1,4 @@
-# SEANCE
+# CAROUSEL
 
 [![make.fun bounty](https://make.fun/badge/u-bryanphan-one-word-for-your-wi-fi-speed-right-now-c9558e2c.svg)](https://make.fun/bounty/u-bryanphan-one-word-for-your-wi-fi-speed-right-now-c9558e2c)
 [![rank](https://make.fun/badge/u-bryanphan-one-word-for-your-wi-fi-speed-right-now-c9558e2c/iqbalrebel27/wifi-word-1223/rank.svg)](https://make.fun/bounty/u-bryanphan-one-word-for-your-wi-fi-speed-right-now-c9558e2c)
@@ -6,8 +6,8 @@
 
 Entry for the make.fun bounty **"One Word for Your Wi-Fi Speed Right
 Now"**: one unforgettable word plus a note of eight words or fewer.
-The router is present in body only; the household gathers round it,
-holds hands, asking if anyone is there.
+The loading spinner goes round and round; it is not a delay before
+the ride — the spinner is the whole ride.
 
 ## How it works
 
